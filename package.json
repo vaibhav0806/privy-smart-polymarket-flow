@@ -1,0 +1,30 @@
+{
+  "name": "privy-smart-wallet-pm-flow",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start"
+  },
+  "dependencies": {
+    "@polymarket/clob-client": "latest",
+    "@privy-io/react-auth": "latest",
+    "@privy-io/server-auth": "latest",
+    "@solana/web3.js": "^1.95.0",
+    "@upstash/redis": "latest",
+    "dotenv": "^16.4.5",
+    "ethers": "^5.7.2",
+    "next": "^15.2.0",
+    "permissionless": "^0.3.4",
+    "react": "^19.0.0",
+    "react-dom": "^19.0.0",
+    "viem": "^2.21.0"
+  },
+  "devDependencies": {
+    "@types/node": "^20",
+    "@types/react": "^19",
+    "@types/react-dom": "^19",
+    "typescript": "^5"
+  }
+}
